@@ -1,1 +1,10 @@
-O bot FACEBOOK recolhe o token de acesso do Facebook para obter a lista de membros dos seus grupos. Os tokens de acesso e os dados dos membros do grupo não são armazenados em nenhuma base de dados permanente e são utilizados apenas para o funcionamento dos comandos do bot. Não partilhamos as suas informações com terceiros.
+A aplicação FACEBOOK foi criada para gerir a comunicação em grupos privados do Facebook, em nome do administrador do grupo.
+
+Recolha de Dados: A aplicação não recolhe nem armazena dados de utilizadores de forma permanente. Para funcionar, a aplicação utiliza um token de acesso fornecido pelo próprio utilizador, e esse token só é usado para aceder aos grupos e aos seus membros durante a sessão de utilização.
+
+Utilização dos Dados: A aplicação utiliza apenas o nome de cada membro do grupo para personalizar as mensagens automáticas. Nenhum outro dado pessoal é usado ou armazenado.
+
+Termos de Serviço: Ao utilizar esta aplicação, o utilizador concorda que é o responsável por todas as mensagens enviadas através do seu token de acesso. A aplicação não se responsabiliza pelo conteúdo das mensagens.
+
+Instruções para Eliminação de Dados:
+Para apagar qualquer dado associado à sua conta, basta enviar um e-mail para dotmaiafd@gmail.com com o assunto 'Eliminar Dados'. O seu token de acesso e qualquer dado de membros de grupo em memória serão imediatamente removidos."
