@@ -1,0 +1,1 @@
+O bot FACEBOOK recolhe o token de acesso do Facebook para obter a lista de membros dos seus grupos. Os tokens de acesso e os dados dos membros do grupo não são armazenados em nenhuma base de dados permanente e são utilizados apenas para o funcionamento dos comandos do bot. Não partilhamos as suas informações com terceiros.
